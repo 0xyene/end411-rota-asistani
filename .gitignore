@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+teslim/
+rapor/onizleme/
+rapor/rapor.html
+ACIKLAMA_REHBERI.md
+sonuclar/deney_log.txt

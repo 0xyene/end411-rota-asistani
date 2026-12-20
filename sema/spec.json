@@ -1,0 +1,1581 @@
+{
+ "canvas": {
+  "w": 1600,
+  "h": 1131
+ },
+ "colors": {
+  "bg": "#FCFBF8",
+  "ink": "#1F2328",
+  "ink2": "#5C6168",
+  "ink3": "#8A8F96",
+  "rule": "#DAD7D0",
+  "accent": "#D9480F",
+  "white": "#FFFFFF",
+  "cell": "#C9C4BA"
+ },
+ "style": {
+  "h1": [
+   "IBM Plex Sans",
+   30,
+   600,
+   38,
+   "ink"
+  ],
+  "lead": [
+   "IBM Plex Sans",
+   17,
+   400,
+   24,
+   "ink"
+  ],
+  "eyebrow": [
+   "IBM Plex Sans",
+   13,
+   600,
+   18,
+   "accent"
+  ],
+  "grp": [
+   "IBM Plex Sans",
+   22,
+   600,
+   28,
+   "ink"
+  ],
+  "name": [
+   "IBM Plex Sans",
+   13.5,
+   500,
+   18,
+   "ink"
+  ],
+  "num": [
+   "IBM Plex Mono",
+   12,
+   400,
+   17,
+   "ink2"
+  ],
+  "src": [
+   "IBM Plex Sans",
+   11.5,
+   400,
+   16,
+   "ink3"
+  ],
+  "meta": [
+   "IBM Plex Sans",
+   13,
+   400,
+   20,
+   "ink2"
+  ],
+  "bandn": [
+   "IBM Plex Sans",
+   13,
+   600,
+   18,
+   "accent"
+  ],
+  "band": [
+   "IBM Plex Sans",
+   13,
+   600,
+   18,
+   "ink"
+  ],
+  "t": [
+   "IBM Plex Sans",
+   15,
+   600,
+   20,
+   "ink"
+  ],
+  "tw": [
+   "IBM Plex Sans",
+   15,
+   600,
+   20,
+   "white"
+  ],
+  "s": [
+   "IBM Plex Sans",
+   12.5,
+   400,
+   17,
+   "ink2"
+  ],
+  "si": [
+   "IBM Plex Sans",
+   12.5,
+   400,
+   17,
+   "ink2"
+  ],
+  "sw": [
+   "IBM Plex Sans",
+   12.5,
+   400,
+   17,
+   "white"
+  ],
+  "mono": [
+   "IBM Plex Mono",
+   11.5,
+   400,
+   16,
+   "ink2"
+  ],
+  "lab": [
+   "IBM Plex Sans",
+   12,
+   500,
+   16,
+   "ink2"
+  ],
+  "laba": [
+   "IBM Plex Sans",
+   12,
+   500,
+   16,
+   "accent"
+  ],
+  "foot": [
+   "IBM Plex Sans",
+   13,
+   600,
+   18,
+   "ink"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "V1",
+   "kind": "multidoc",
+   "x": 236,
+   "y": 148,
+   "w": 306,
+   "h": 104,
+   "lines": [
+    [
+     "t",
+     "Sipariş ve dalga kayıtları"
+    ],
+    [
+     "mono",
+     "Customer_Order.csv"
+    ],
+    [
+     "mono",
+     "Picking_Wave.csv"
+    ],
+    [
+     "s",
+     "32.634 sipariş, 9.707 dalga, 22 operatör"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "V2",
+   "kind": "multidoc",
+   "x": 568,
+   "y": 148,
+   "w": 306,
+   "h": 104,
+   "lines": [
+    [
+     "t",
+     "Depo geometrisi"
+    ],
+    [
+     "mono",
+     "Storage_Location.csv"
+    ],
+    [
+     "mono",
+     "Support_Points_Navigation.csv"
+    ],
+    [
+     "s",
+     "2.292 raf gözü (x, y, z), 44 yol noktası"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "V3",
+   "kind": "multidoc",
+   "x": 900,
+   "y": 148,
+   "w": 306,
+   "h": 104,
+   "lines": [
+    [
+     "t",
+     "Ürün ve stok yerleşimi"
+    ],
+    [
+     "mono",
+     "Product.csv"
+    ],
+    [
+     "mono",
+     "4 yerleşim dosyası (*_Storage.csv)"
+    ],
+    [
+     "s",
+     "208 ürün (ABC), 4 yerleşim politikası"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "V4",
+   "kind": "manual",
+   "x": 1232,
+   "y": 148,
+   "w": 306,
+   "h": 104,
+   "lines": [
+    [
+     "t",
+     "Operasyon parametreleri"
+    ],
+    [
+     "mono",
+     "kullanıcıdan veya varsayım"
+    ],
+    [
+     "s",
+     "27 adet, 1 m/s, adet başına 10 s"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Başla",
+   "kind": "terminal",
+   "x": 224,
+   "y": 324.0,
+   "w": 96,
+   "h": 40,
+   "lines": [
+    [
+     "tw",
+     "Başla"
+    ]
+   ]
+  },
+  {
+   "id": "A1",
+   "kind": "io",
+   "x": 360,
+   "y": 312.0,
+   "w": 290,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Planlamacının isteği"
+    ],
+    [
+     "si",
+     "“43175 no'lu dalgayı en kısa rotayla topla”"
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "kind": "ai",
+   "x": 690,
+   "y": 312.0,
+   "w": 270,
+   "h": 64,
+   "lines": [
+    [
+     "tw",
+     "İsteği senaryoya çevir"
+    ],
+    [
+     "sw",
+     "Claude Haiku → JSON senaryo şeması"
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "kind": "process",
+   "x": 1012,
+   "y": 312.0,
+   "w": 330,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Verileri oku ve eşleştir"
+    ],
+    [
+     "s",
+     "pandas: dalga, sipariş, ürün, raf gözü"
+    ]
+   ]
+  },
+  {
+   "id": "B1",
+   "kind": "process",
+   "x": 1196,
+   "y": 441.0,
+   "w": 294,
+   "h": 72,
+   "lines": [
+    [
+     "t",
+     "Veriyi doğrula ve temizle"
+    ],
+    [
+     "s",
+     "konum kodu ayrıştırma, beden ve"
+    ],
+    [
+     "s",
+     "birim düzeltme, kat filtresi"
+    ]
+   ]
+  },
+  {
+   "id": "B2",
+   "kind": "decision",
+   "x": 1024,
+   "y": 434.0,
+   "w": 132,
+   "h": 86,
+   "lines": [
+    [
+     "t",
+     "Tutarlı mı?"
+    ]
+   ]
+  },
+  {
+   "id": "B3",
+   "kind": "process",
+   "x": 740,
+   "y": 445.0,
+   "w": 244,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Toplama noktalarını çıkar"
+    ],
+    [
+     "s",
+     "erişim noktası; ort. 10, en çok 24"
+    ]
+   ]
+  },
+  {
+   "id": "B4",
+   "kind": "process",
+   "x": 452,
+   "y": 445.0,
+   "w": 248,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Koridor ağını kur"
+    ],
+    [
+     "s",
+     "NetworkX; I/O veriden: CC-09"
+    ]
+   ]
+  },
+  {
+   "id": "B5",
+   "kind": "process",
+   "x": 224,
+   "y": 445.0,
+   "w": 188,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Mesafe matrisi"
+    ],
+    [
+     "s",
+     "Dijkstra, yürünebilir yol"
+    ]
+   ]
+  },
+  {
+   "id": "C1",
+   "kind": "decision",
+   "x": 224,
+   "y": 601.0,
+   "w": 142,
+   "h": 92,
+   "lines": [
+    [
+     "t",
+     "Adet > 27?"
+    ],
+    [
+     "s",
+     "araba kapasitesi"
+    ]
+   ]
+  },
+  {
+   "id": "C2a",
+   "kind": "process",
+   "x": 430,
+   "y": 567.0,
+   "w": 222,
+   "h": 52,
+   "lines": [
+    [
+     "t",
+     "Çoklu tur (CVRP)"
+    ]
+   ]
+  },
+  {
+   "id": "C2b",
+   "kind": "process",
+   "x": 430,
+   "y": 675.0,
+   "w": 222,
+   "h": 52,
+   "lines": [
+    [
+     "t",
+     "Tek tur (TSP)"
+    ]
+   ]
+  },
+  {
+   "id": "C3",
+   "kind": "process",
+   "x": 728,
+   "y": 615.0,
+   "w": 290,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Rotayı optimize et"
+    ],
+    [
+     "s",
+     "Gurobi MILP (gap 0); yedek: 2-opt"
+    ]
+   ]
+  },
+  {
+   "id": "C4",
+   "kind": "process",
+   "x": 1066,
+   "y": 615.0,
+   "w": 290,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Referans rotalarla karşılaştır"
+    ],
+    [
+     "s",
+     "kayıtlı WMS sırası, S-shape"
+    ]
+   ]
+  },
+  {
+   "id": "D1",
+   "kind": "process",
+   "x": 1226,
+   "y": 798.0,
+   "w": 264,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "KPI hesapla"
+    ],
+    [
+     "s",
+     "mesafe, süre, % iyileşme"
+    ]
+   ]
+  },
+  {
+   "id": "D2",
+   "kind": "ai",
+   "x": 926,
+   "y": 798.0,
+   "w": 256,
+   "h": 64,
+   "lines": [
+    [
+     "tw",
+     "Sonucu açıkla"
+    ],
+    [
+     "sw",
+     "Claude Sonnet + RAG, sayı kontrolü"
+    ]
+   ]
+  },
+  {
+   "id": "D3",
+   "kind": "io",
+   "x": 626,
+   "y": 798.0,
+   "w": 256,
+   "h": 64,
+   "lines": [
+    [
+     "t",
+     "Çıktıları sun"
+    ]
+   ]
+  },
+  {
+   "id": "D4",
+   "kind": "decision",
+   "x": 438,
+   "y": 786.0,
+   "w": 142,
+   "h": 88,
+   "lines": [
+    [
+     "t",
+     "Yeni senaryo?"
+    ]
+   ]
+  },
+  {
+   "id": "Bitir",
+   "kind": "terminal",
+   "x": 224,
+   "y": 810.0,
+   "w": 96,
+   "h": 40,
+   "lines": [
+    [
+     "tw",
+     "Bitir"
+    ]
+   ]
+  },
+  {
+   "id": "Ç1",
+   "kind": "doc",
+   "x": 254,
+   "y": 904,
+   "w": 290,
+   "h": 74,
+   "lines": [
+    [
+     "t",
+     "Sıralı toplama listesi"
+    ],
+    [
+     "s",
+     "toplayıcı için, CSV veya PDF"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Ç2",
+   "kind": "doc",
+   "x": 572,
+   "y": 904,
+   "w": 290,
+   "h": 74,
+   "lines": [
+    [
+     "t",
+     "Rota haritası"
+    ],
+    [
+     "s",
+     "depo planı üzerinde çizilmiş tur"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Ç3",
+   "kind": "doc",
+   "x": 890,
+   "y": 904,
+   "w": 290,
+   "h": 74,
+   "lines": [
+    [
+     "t",
+     "Karşılaştırma tablosu"
+    ],
+    [
+     "s",
+     "Gurobi, 2-opt, WMS sırası, S-shape"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Ç4",
+   "kind": "doc",
+   "x": 1208,
+   "y": 904,
+   "w": 290,
+   "h": 74,
+   "lines": [
+    [
+     "t",
+     "Tasarım önerisi"
+    ],
+    [
+     "s",
+     "Hybrid yerleşim + Gurobi rotası"
+    ]
+   ],
+   "align": "left"
+  }
+ ],
+ "edges": [
+  {
+   "pts": [
+    [
+     389.0,
+     248
+    ],
+    [
+     389.0,
+     282
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     721.0,
+     248
+    ],
+    [
+     721.0,
+     282
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     1053.0,
+     248
+    ],
+    [
+     1053.0,
+     282
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     1385.0,
+     252
+    ],
+    [
+     1385.0,
+     282
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     389.0,
+     282
+    ],
+    [
+     1385.0,
+     282
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     1177.0,
+     282
+    ],
+    [
+     1177.0,
+     312.0
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     320,
+     344
+    ],
+    [
+     368,
+     344
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     642,
+     344
+    ],
+    [
+     690,
+     344
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     960,
+     344
+    ],
+    [
+     1012,
+     344
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1342,
+     344
+    ],
+    [
+     1518,
+     344
+    ],
+    [
+     1518,
+     477
+    ],
+    [
+     1490,
+     477
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1196,
+     477
+    ],
+    [
+     1156,
+     477
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1024,
+     477
+    ],
+    [
+     984,
+     477
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     740,
+     477
+    ],
+    [
+     700,
+     477
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     452,
+     477
+    ],
+    [
+     412,
+     477
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     224,
+     477
+    ],
+    [
+     198,
+     477
+    ],
+    [
+     198,
+     647
+    ],
+    [
+     224,
+     647
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1090,
+     434.0
+    ],
+    [
+     1090,
+     376
+    ]
+   ],
+   "kind": "ai",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     295,
+     601.0
+    ],
+    [
+     295,
+     593
+    ],
+    [
+     430,
+     593
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     295,
+     693
+    ],
+    [
+     295,
+     701
+    ],
+    [
+     430,
+     701
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     652,
+     593
+    ],
+    [
+     690,
+     593
+    ],
+    [
+     690,
+     647
+    ],
+    [
+     728,
+     647
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     652,
+     701
+    ],
+    [
+     690,
+     701
+    ],
+    [
+     690,
+     647
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     1018,
+     647
+    ],
+    [
+     1066,
+     647
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1356,
+     647
+    ],
+    [
+     1518,
+     647
+    ],
+    [
+     1518,
+     830
+    ],
+    [
+     1490,
+     830
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1226,
+     830
+    ],
+    [
+     1182,
+     830
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     926,
+     830
+    ],
+    [
+     874,
+     830
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     634,
+     830
+    ],
+    [
+     580,
+     830
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     438,
+     830
+    ],
+    [
+     320,
+     830
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     509,
+     786.0
+    ],
+    [
+     509,
+     768
+    ],
+    [
+     170,
+     768
+    ],
+    [
+     170,
+     424
+    ],
+    [
+     825,
+     424
+    ],
+    [
+     825,
+     376
+    ]
+   ],
+   "kind": "ai",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     754,
+     862
+    ],
+    [
+     754,
+     886
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     399.0,
+     886
+    ],
+    [
+     1353.0,
+     886
+    ]
+   ],
+   "kind": "flow",
+   "head": false
+  },
+  {
+   "pts": [
+    [
+     399.0,
+     886
+    ],
+    [
+     399.0,
+     904
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     717.0,
+     886
+    ],
+    [
+     717.0,
+     904
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1035.0,
+     886
+    ],
+    [
+     1035.0,
+     904
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  },
+  {
+   "pts": [
+    [
+     1353.0,
+     886
+    ],
+    [
+     1353.0,
+     904
+    ]
+   ],
+   "kind": "flow",
+   "head": true
+  }
+ ],
+ "texts": [
+  {
+   "id": "Üst satır",
+   "x": 56,
+   "y": 30,
+   "w": 1100,
+   "lines": [
+    [
+     "eyebrow",
+     "END 411 Bütünleşik Üretim Sistemleri  —  Proje final teslimi (güncel akış şeması)"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Başlık",
+   "x": 56,
+   "y": 50,
+   "w": 1150,
+   "lines": [
+    [
+     "h1",
+     "Depolarda Sipariş Toplama Rota Optimizasyonu YZ Asistanı - Akış Şeması"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Grup",
+   "x": 1244,
+   "y": 58,
+   "w": 300,
+   "lines": [
+    [
+     "grp",
+     "Grup 11"
+    ]
+   ],
+   "align": "right"
+  },
+  {
+   "id": "Bant 1",
+   "x": 56,
+   "y": 144,
+   "w": 100,
+   "lines": [
+    [
+     "bandn",
+     "1"
+    ],
+    [
+     "band",
+     "Veri toplama"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Bant 2",
+   "x": 56,
+   "y": 424,
+   "w": 100,
+   "lines": [
+    [
+     "bandn",
+     "2"
+    ],
+    [
+     "band",
+     "Ön işleme ve"
+    ],
+    [
+     "band",
+     "modelleme"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Bant 3",
+   "x": 56,
+   "y": 562,
+   "w": 100,
+   "lines": [
+    [
+     "bandn",
+     "3"
+    ],
+    [
+     "band",
+     "Optimizasyon"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Bant 4",
+   "x": 56,
+   "y": 764,
+   "w": 100,
+   "lines": [
+    [
+     "bandn",
+     "4"
+    ],
+    [
+     "band",
+     "Değerlendirme"
+    ],
+    [
+     "band",
+     "ve çıktı"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": null,
+   "x": 990,
+   "y": 457,
+   "w": 300,
+   "lines": [
+    [
+     "lab",
+     "Evet"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": null,
+   "x": 1100,
+   "y": 404,
+   "w": 300,
+   "lines": [
+    [
+     "laba",
+     "Hayır, YZ eksik bilgiyi sorar"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": null,
+   "x": 303,
+   "y": 573,
+   "w": 300,
+   "lines": [
+    [
+     "lab",
+     "Evet"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": null,
+   "x": 303,
+   "y": 707,
+   "w": 300,
+   "lines": [
+    [
+     "lab",
+     "Hayır"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": null,
+   "x": 414,
+   "y": 810,
+   "w": 300,
+   "lines": [
+    [
+     "lab",
+     "Hayır"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": null,
+   "x": 180,
+   "y": 750,
+   "w": 300,
+   "lines": [
+    [
+     "laba",
+     "Evet, YZ yeni senaryoyu kurar"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Lejant başlık",
+   "x": 56,
+   "y": 1012,
+   "w": 200,
+   "lines": [
+    [
+     "foot",
+     "Semboller"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Grup üyeleri başlık",
+   "x": 820,
+   "y": 1012,
+   "w": 300,
+   "lines": [
+    [
+     "foot",
+     "Grup üyeleri"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Üye — Arda Yalçın",
+   "x": 820,
+   "y": 1042,
+   "w": 140,
+   "lines": [
+    [
+     "name",
+     "Arda Yalçın"
+    ],
+    [
+     "num",
+     "070230006"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Üye — Ali Altın",
+   "x": 965,
+   "y": 1042,
+   "w": 140,
+   "lines": [
+    [
+     "name",
+     "Ali Altın"
+    ],
+    [
+     "num",
+     "070210014"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Üye — Recep Emin Söğüt",
+   "x": 1110,
+   "y": 1042,
+   "w": 140,
+   "lines": [
+    [
+     "name",
+     "Recep Emin Söğüt"
+    ],
+    [
+     "num",
+     "070230802"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Üye — Kerem Işıktekiner",
+   "x": 1255,
+   "y": 1042,
+   "w": 140,
+   "lines": [
+    [
+     "name",
+     "Kerem Işıktekiner"
+    ],
+    [
+     "num",
+     "070210062"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Üye — Alperen Su",
+   "x": 1400,
+   "y": 1042,
+   "w": 140,
+   "lines": [
+    [
+     "name",
+     "Alperen Su"
+    ],
+    [
+     "num",
+     "070210022"
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "id": "Kaynak",
+   "x": 820,
+   "y": 1094,
+   "w": 724,
+   "lines": [
+    [
+     "src",
+     "Veri seti: de Assis (2024), Mendeley Data, doi:10.17632/pf2w725pw3.1, CC BY 4.0"
+    ]
+   ],
+   "align": "left"
+  }
+ ],
+ "rules": [
+  [
+   56,
+   128,
+   1544,
+   128,
+   "ink"
+  ],
+  [
+   56,
+   408,
+   1544,
+   408,
+   "rule"
+  ],
+  [
+   56,
+   546,
+   1544,
+   546,
+   "rule"
+  ],
+  [
+   56,
+   748,
+   1544,
+   748,
+   "rule"
+  ],
+  [
+   56,
+   996,
+   1544,
+   996,
+   "ink"
+  ]
+ ],
+ "legend": [
+  {
+   "kind": "terminal",
+   "x": 56,
+   "y": 1042,
+   "label": "Başla / bitir"
+  },
+  {
+   "kind": "process",
+   "x": 224,
+   "y": 1042,
+   "label": "İşlem"
+  },
+  {
+   "kind": "ai",
+   "x": 392,
+   "y": 1042,
+   "label": "YZ adımı (Claude)"
+  },
+  {
+   "kind": "decision",
+   "x": 560,
+   "y": 1042,
+   "label": "Karar"
+  },
+  {
+   "kind": "io",
+   "x": 56,
+   "y": 1082,
+   "label": "Girdi / çıktı"
+  },
+  {
+   "kind": "multidoc",
+   "x": 224,
+   "y": 1082,
+   "label": "Veri dosyası"
+  },
+  {
+   "kind": "manual",
+   "x": 392,
+   "y": 1082,
+   "label": "Elle girilen veri"
+  },
+  {
+   "kind": "loop",
+   "x": 560,
+   "y": 1082,
+   "label": "YZ geri bildirimi"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "dalga43175": [
+  {
+   "Yöntem": "Gurobi (optimal)",
+   "Mesafe (m)": 215.2,
+   "Süre (dk)": 7.1,
+   "Tur": 1,
+   "Çözüm süresi (s)": 0.003,
+   "Durum": "optimal",
+   "WMS'e göre iyileşme (%)": 0.7,
+   "S-shape'e göre iyileşme (%)": 13.2
+  },
+  {
+   "Yöntem": "En yakın komşu + 2-opt",
+   "Mesafe (m)": 224.7,
+   "Süre (dk)": 7.2,
+   "Tur": 1,
+   "Çözüm süresi (s)": 0.0,
+   "Durum": "sezgisel",
+   "WMS'e göre iyileşme (%)": -3.6,
+   "S-shape'e göre iyileşme (%)": 9.4
+  },
+  {
+   "Yöntem": "En yakın komşu",
+   "Mesafe (m)": 226.3,
+   "Süre (dk)": 7.3,
+   "Tur": 1,
+   "Çözüm süresi (s)": 0.0,
+   "Durum": "sezgisel",
+   "WMS'e göre iyileşme (%)": -4.4,
+   "S-shape'e göre iyileşme (%)": 8.7
+  },
+  {
+   "Yöntem": "WMS sırası (mevcut)",
+   "Mesafe (m)": 216.8,
+   "Süre (dk)": 7.1,
+   "Tur": 1,
+   "Çözüm süresi (s)": 0.0,
+   "Durum": "referans",
+   "WMS'e göre iyileşme (%)": 0.0,
+   "S-shape'e göre iyileşme (%)": 12.6
+  },
+  {
+   "Yöntem": "S-shape",
+   "Mesafe (m)": 248.0,
+   "Süre (dk)": 7.6,
+   "Tur": 1,
+   "Çözüm süresi (s)": 0.0,
+   "Durum": "referans",
+   "WMS'e göre iyileşme (%)": -14.4,
+   "S-shape'e göre iyileşme (%)": 0.0
+  }
+ ],
+ "dalga43175_ozet": {
+  "adet": 21,
+  "durak": 10
+ },
+ "cvrp33746": {
+  "adet": 28,
+  "durak": 19,
+  "gurobi": [
+   331.2,
+   3,
+   "optimal"
+  ],
+  "2opt": [
+   333.4,
+   3,
+   "sezgisel"
+  ],
+  "nn": [
+   371.1,
+   3,
+   "sezgisel"
+  ],
+  "wms": [
+   421.6,
+   2,
+   "referans"
+  ],
+  "sshape": [
+   410.8,
+   2,
+   "referans"
+  ]
+ },
+ "tum": {
+  "dalga": 7322,
+  "cvrp": 53,
+  "optimal_oran": 1.0,
+  "ort_ms": 3.4,
+  "max_s": 2.5,
+  "durak_ort": 10.3,
+  "durak_max": 24,
+  "yontem": {
+   "Gurobi (optimal)": {
+    "ort": 184.8,
+    "medyan": 192.7,
+    "toplam_km": 1353.0,
+    "fark_opt": 0.0
+   },
+   "En yakın komşu + 2-opt": {
+    "ort": 186.8,
+    "medyan": 194.0,
+    "toplam_km": 1368.0,
+    "fark_opt": 0.82
+   },
+   "En yakın komşu": {
+    "ort": 196.0,
+    "medyan": 202.5,
+    "toplam_km": 1435.0,
+    "fark_opt": 4.75
+   },
+   "S-shape": {
+    "ort": 214.0,
+    "medyan": 220.0,
+    "toplam_km": 1567.0,
+    "fark_opt": 13.39
+   },
+   "WMS sırası (mevcut)": {
+    "ort": 216.3,
+    "medyan": 220.4,
+    "toplam_km": 1584.0,
+    "fark_opt": 14.0
+   }
+  },
+  "iy_wms_ort": 10.9,
+  "iy_wms_med": 9.2,
+  "wms_optimal_oran": 28.0,
+  "iy_wms_10_ustu": 48.0,
+  "iy_wms_max": 58.9,
+  "iy_ss_ort": 10.9,
+  "iy_ss_med": 11.4,
+  "toplam_azalma": 14.6,
+  "saat": 64.0
+ },
+ "yerlesim": {
+  "Mevcut (WMS kayıtları)": {
+   "Gurobi (optimal)": 175.7,
+   "En yakın komşu + 2-opt": 177.6,
+   "S-shape": 201.8,
+   "WMS sırası (mevcut)": 205.7
+  },
+  "Random (rastgele)": {
+   "Gurobi (optimal)": 209.5,
+   "En yakın komşu + 2-opt": 211.8,
+   "S-shape": 244.0,
+   "WMS sırası (mevcut)": 367.6
+  },
+  "Class-Based (ABC sınıfı)": {
+   "Gurobi (optimal)": 144.7,
+   "En yakın komşu + 2-opt": 145.8,
+   "S-shape": 172.5,
+   "WMS sırası (mevcut)": 224.4
+  },
+  "Dedicated (sabit göz)": {
+   "Gurobi (optimal)": 203.0,
+   "En yakın komşu + 2-opt": 205.4,
+   "S-shape": 246.3,
+   "WMS sırası (mevcut)": 338.8
+  },
+  "Hybrid (karma)": {
+   "Gurobi (optimal)": 132.0,
+   "En yakın komşu + 2-opt": 132.8,
+   "S-shape": 148.9,
+   "WMS sırası (mevcut)": 207.8
+  }
+ },
+ "yerlesim_eslesme": {
+  "Class-Based (ABC sınıfı)": 98.9,
+  "Dedicated (sabit göz)": 99.0,
+  "Hybrid (karma)": 100.0,
+  "Mevcut (WMS kayıtları)": 100.0,
+  "Random (rastgele)": 90.9
+ },
+ "yerlesim_dalga": 500,
+ "yerlesim_optimal": 1.0,
+ "hybrid_vs_bugun": 35.8,
+ "hybrid_vs_orij_gurobi": 24.9,
+ "class_vs_bugun": 29.7,
+ "io": [
+  {
+   "etiket": "CC-09",
+   "nokta": "(403.0, 751.0)",
+   "spearman": 0.89
+  },
+  {
+   "etiket": "CC-10",
+   "nokta": "(403.0, 841.0)",
+   "spearman": 0.85
+  },
+  {
+   "etiket": "RC-09",
+   "nokta": "(686.0, 751.0)",
+   "spearman": 0.817
+  },
+  {
+   "etiket": "RC-08",
+   "nokta": "(686.0, 631.0)",
+   "spearman": 0.789
+  },
+  {
+   "etiket": "CC-08",
+   "nokta": "(403.0, 631.0)",
+   "spearman": 0.782
+  }
+ ],
+ "veri": {
+  "siparis_satiri": 122370,
+  "siparis": 32634,
+  "musteri": 588,
+  "toplama_satiri": 215192,
+  "dalga": 9707,
+  "operator": 22,
+  "raf_gozu": 2292,
+  "urun": 208,
+  "beden_duzeltilen_siparis": 41549,
+  "beden_duzeltilen_dalga": 13380,
+  "beden_ondalik_siparis": 38846,
+  "beden_mm_siparis": 2703,
+  "beden_ondalik_dalga": 0,
+  "beden_mm_dalga": 13380,
+  "gecersiz_konum_satiri": 23559,
+  "planda_olmayan_satir": 23609
+ },
+ "temiz_dalga": 7322
+}
