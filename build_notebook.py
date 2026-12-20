@@ -220,10 +220,10 @@ print(f"{a} → {b}: yürüme {depo.mesafe(a, b):.1f} m, kuş uçuşu {depo.kus_
     h.append(MD("""## 5. Optimizasyon: TSP / CVRP (Gurobi) ve sezgiseller
 **Adet > 27?** Toplam adet araba kapasitesini aşmıyorsa tek tur yeterlidir (TSP). Aşıyorsa dalga birden fazla tura bölünür (CVRP).
 
-*TSP modeli:* $x_{ij}\\in\\{0,1\\}$, $\\min \\sum d_{ij}x_{ij}$, her düğümün derecesi 2, alt tur kısıtı
-$\\sum_{i,j\\in S} x_{ij} \\le |S|-1$ çözüm sırasında gerektikçe eklenir (lazy constraint).
+*TSP modeli:* $x_{ij}\\in\\{0,1\\}$ ($i<j$), $\\min \\sum_{i<j} d_{ij}x_{ij}$, derece kısıtı $\\sum_{j<i} x_{ji} + \\sum_{j>i} x_{ij} = 2$ (her $i \\in V$), alt tur kısıtı
+$\\sum_{i,j\\in S,\\, i<j} x_{ij} \\le |S|-1$ ($S \\subset V$, $2 \\le |S| \\le |V|-1$) çözüm sırasında gerektikçe eklenir (lazy constraint). $S = V$ için kısıt yazılmaz, çünkü tam tur $|V|$ kenar kullanır.
 
-*CVRP modeli:* yönlü $x_{ij}$, tur sayısı $K$ tam sayı, MTZ yük kısıtı $u_j \\ge u_i + q_j - Q(1-x_{ij})$, $q_i \\le u_i \\le Q$.
+*CVRP modeli:* yönlü $x_{ij}$, tur sayısı $K$ tam sayı, MTZ yük kısıtı $u_j \\ge u_i + q_j - Q(1-x_{ij})$ ($i,j \\ge 1$, $i \\ne j$), $q_i \\le u_i \\le Q$ ($i \\ge 1$; düğüm 0 I/O noktasıdır, yükü yoktur).
 
 Gurobi çözüm bulamazsa ya da lisans sınırı aşılırsa en yakın komşu + 2-opt devreye girer.
 **Referans rotalar:** kayıtlı WMS sırası ve S-shape. İkisi de aynı koridor grafında hesaplanır."""))

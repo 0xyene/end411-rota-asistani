@@ -233,15 +233,19 @@ def govde():
     h.append(baslik("4.3", "Matematiksel modeller"))
     h.append("""<p><b>Tek tur (TSP).</b> Toplam adet kapasiteyi aşmazsa toplayıcı dalgayı tek turda toplar. Düğüm 0 I/O noktasıdır. Diğer düğümler erişim noktalarıdır.
     Model simetriktir:</p>
-    <p class='denklem'>min Σ<sub>i&lt;j</sub> d<sub>ij</sub> x<sub>ij</sub> &nbsp; öyle ki &nbsp; Σ<sub>j</sub> x<sub>ij</sub> = 2 (her i), &nbsp;
-    Σ<sub>i,j∈S</sub> x<sub>ij</sub> ≤ |S| − 1 (her alt küme S), &nbsp; x<sub>ij</sub> ∈ {0,1}</p>
-    <p>x<sub>ij</sub> = 1 ise toplayıcı i ile j arasında doğrudan yürür. Alt tur kısıtlarının (DFJ) sayısı üstel olarak artar. Bu yüzden model bu kısıtları başta içermez.
+    <p class='denklem'>min Σ<sub>i&lt;j</sub> d<sub>ij</sub> x<sub>ij</sub> &nbsp; öyle ki<br>
+    Σ<sub>j&lt;i</sub> x<sub>ji</sub> + Σ<sub>j&gt;i</sub> x<sub>ij</sub> = 2 &nbsp; (her i ∈ V)<br>
+    Σ<sub>i,j∈S, i&lt;j</sub> x<sub>ij</sub> ≤ |S| − 1 &nbsp; (her S ⊂ V, 2 ≤ |S| ≤ |V| − 1)<br>
+    x<sub>ij</sub> ∈ {0,1} &nbsp; (i &lt; j)</p>
+    <p>V, I/O noktası ve erişim noktalarından oluşan düğüm kümesidir. x<sub>ij</sub> yalnızca i &lt; j için tanımlıdır.
+    x<sub>ij</sub> = 1 ise toplayıcı i ile j arasında doğrudan yürür. S = V için kısıt yazılmaz, çünkü tam tur |V| kenar kullanır. Alt tur kısıtlarının (DFJ) sayısı üstel olarak artar. Bu yüzden model bu kısıtları başta içermez.
     Gurobi bir tam sayılı çözüm bulunca bir geri çağırma fonksiyonu alt turları arar. Fonksiyon, ihlal edilen kısıtı o an modele ekler (lazy constraint).
-    Model, 2-opt turunu başlangıç çözümü olarak alır.</p>
+    Model, 2-opt turunu başlangıç çözümü olarak alır.
+    Gurobi, optimallik açığı (MIP gap) %0,01'in altına inince çözümü optimal kabul eder. Tüm çalıştırmalarda en büyük açık 3·10<sup>−8</sup> oldu.</p>
     <p><b>Çoklu tur (CVRP).</b> Toplam adet kapasiteyi aşarsa araç yönlü bir model kullanır. K tur sayısıdır. q<sub>i</sub>, i noktasındaki adettir.
     u<sub>i</sub>, i noktasından sonra arabadaki yüktür:</p>
     <p class='denklem'>min Σ d<sub>ij</sub> x<sub>ij</sub> &nbsp; öyle ki &nbsp; her i≥1 için bir giriş ve bir çıkış, &nbsp; Σ<sub>j</sub> x<sub>0j</sub> = Σ<sub>j</sub> x<sub>j0</sub> = K, &nbsp;
-    K ≥ ⌈Σq / Q⌉,<br>u<sub>j</sub> ≥ u<sub>i</sub> + q<sub>j</sub> − Q(1 − x<sub>ij</sub>), &nbsp; q<sub>i</sub> ≤ u<sub>i</sub> ≤ Q</p>
+    K ≥ ⌈Σq / Q⌉,<br>u<sub>j</sub> ≥ u<sub>i</sub> + q<sub>j</sub> − Q(1 − x<sub>ij</sub>) &nbsp; (i, j ≥ 1, i ≠ j), &nbsp; q<sub>i</sub> ≤ u<sub>i</sub> ≤ Q &nbsp; (i ≥ 1)</p>
     <p>MTZ yük kısıtı iki iş yapar: kapasiteyi korur ve I/O noktasına uğramayan döngüleri engeller. Bir noktadaki adet kapasiteyi aşarsa araç noktayı parçalara böler.
     Her parça kapasiteyi aşmaz. Gurobi bir çözüm bulamazsa ya da ücretsiz lisansın boyut sınırı aşılırsa araç bir sezgisele geçer.</p>""")
     h.append(baslik("4.4", "Sezgiseller ve referans rotalar"))

@@ -151,7 +151,8 @@ def gurobi_tsp(P, zaman_siniri=30.0):
     """Tek tur (TSP), simetrik model, alt turlar 'tembel kısıt' (lazy constraint) ile engellenir.
 
     x[i,j] = 1  <=> toplayıcı i ile j arasında doğrudan yürür (i<j).
-    Amaç: min Σ d_ij x_ij.  Her düğümün derecesi 2.  Alt tur: Σ_{i,j∈S} x_ij ≤ |S|-1.
+    Amaç: min Σ_{i<j} d_ij x_ij.  Derece: Σ_{j≠i} x[min(i,j),max(i,j)] = 2.
+    Alt tur: Σ_{i,j∈S, i<j} x_ij ≤ |S|-1, S ⊂ V, 2 ≤ |S| ≤ n-1 (S = V için yazılmaz).
     """
     D = P["D"]
     n = len(P["duraklar"])
