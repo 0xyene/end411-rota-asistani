@@ -33,9 +33,18 @@ ORNEKLER = [
 
 
 # ------------------------------------------------------------------ durum
+@st.cache_resource(show_spinner="Veri yükleniyor, koridor ağı kuruluyor (yalnızca ilk açılışta)...")
+def ortak_asistan():
+    """Veri, koridor grafı, I/O noktası ve bilgi tabanı sunucuda bir kez kurulur; tüm ziyaretçiler paylaşır."""
+    return Asistan()
+
+
 if "asistan" not in st.session_state:
-    with st.spinner("Veri yükleniyor, koridor ağı kuruluyor..."):
-        st.session_state.asistan = Asistan()
+    import copy
+    a_ortak = ortak_asistan()
+    a_yeni = copy.copy(a_ortak)          # ağır parçalar paylaşılır, sohbet durumu her ziyaretçiye ayrı
+    a_yeni.senaryo, a_yeni.bekleyen, a_yeni.gecmis = None, None, []
+    st.session_state.asistan = a_yeni
     st.session_state.mesajlar = []      # (rol, içerik sözlüğü)
 a: Asistan = st.session_state.asistan
 
